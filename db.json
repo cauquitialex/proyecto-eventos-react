@@ -1,0 +1,9 @@
+{
+  "events": [
+    { "id": "1", "title": "Feria de Innovación 2026", "type": "Académico", "date": "2026-12-20", "location": "Auditorio principal", "description": "Exposición de proyectos universitarios." },
+    { "id": "2", "title": "Taller de Desarrollo Web", "type": "Taller", "date": "2026-12-22", "location": "Laboratorio 3", "description": "Introducción práctica a React." }
+  ],
+  "participants": [
+    { "id": "1", "name": "Ana Torres", "email": "ana@example.com", "role": "Estudiante", "eventId": "1" }
+  ]
+}

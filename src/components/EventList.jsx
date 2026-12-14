@@ -1,0 +1,4 @@
+export default function EventList({ events, onEdit, onDelete }) {
+  if (!events.length) return <div className="alert alert-info">No hay eventos que coincidan con la búsqueda.</div>;
+  return <div className="row g-3">{events.map(event => <div className="col-md-6" key={event.id}><article className="card h-100 shadow-sm"><div className="card-body"><div className="d-flex justify-content-between gap-2"><h3 className="h5">{event.title}</h3><span className="badge text-bg-info align-self-start">{event.type}</span></div><p className="text-secondary mb-1">{event.date} · {event.location}</p><p>{event.description || 'Sin descripción.'}</p><div className="d-flex gap-2"><button className="btn btn-sm btn-outline-primary" onClick={() => onEdit(event)}>Editar</button><button className="btn btn-sm btn-outline-danger" onClick={() => onDelete(event.id)}>Eliminar</button></div></div></article></div>)}</div>;
+}
